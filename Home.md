@@ -1,3 +1,5 @@
-#### Welcome to the se_sahana wiki!
-See here for iteration 0 deliverables:
+# Welcome to the se_sahana wiki!
+
+#### To Do:
+- [ ] [Iteration 0 Deliverables](https://github.com/shalan12/se_sahana/wiki/Iteration-0-Deliverables)
 
