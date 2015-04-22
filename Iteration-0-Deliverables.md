@@ -21,4 +21,4 @@
 
 6. As an NGO-worker.
    So that I can make inferences about which emergencies types are likely to recieve contribution from what types of users.
-   I want to view the details about all the users that contributed to an emergency.
+   I want to view the details about all the users that contributed to an emergency and all the emergencies to which a certain user contributed
